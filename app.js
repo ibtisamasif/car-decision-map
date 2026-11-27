@@ -25,7 +25,7 @@ const PROMPT_EXAMPLE_STATE = {
   cur: "75,00,000",
   yrs: "5",
   ret: "10",
-  pet: "393",
+  pet: "312",
   ele: "27",
   solar: true,
   rise: "0",
@@ -209,7 +209,7 @@ function calculateDecisionMap(s) {
   const yrs = Math.max(1, Math.min(15, Math.round(parseNum(s.yrs) || 5)));
   const r = Math.max(0, Math.min(40, parseNum(s.ret)));
   const rise = Math.max(0, Math.min(40, parseNum(s.rise)));
-  const pet = parseNum(s.pet) || 393;
+  const pet = parseNum(s.pet) || 312;
   const ele = parseNum(s.ele) || 60;
 
   const oFuel = s.oFuel === "ev" ? "ev" : "pet";
@@ -1122,7 +1122,7 @@ function renderFormsSection() {
               type="text"
               inputmode="decimal"
               class="field-input"
-              placeholder="393"
+              placeholder="312"
               value="${escapeHtml(state.pet)}"
               data-bind-decimal="pet"
             />
